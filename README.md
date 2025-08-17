@@ -269,7 +269,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Built with ❤️ by developers, for developers**
 
-- 🎨 Inspired by [uiverse.io](https://uiverse.io)
 - ⚡ Powered by [Next.js](https://nextjs.org)
 - 🎭 Styled with [TailwindCSS](https://tailwindcss.com)
 - ✨ Animated with [Framer Motion](https://framer.dev/motion)
